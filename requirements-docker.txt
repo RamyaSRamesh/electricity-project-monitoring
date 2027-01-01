@@ -1,0 +1,9 @@
+ï»¿pyspark==4.2.0
+pandas==2.3.3
+numpy==2.5.5
+fastapi==0.163.2
+uvicorn==0.57.0
+pydantic==2.14.4
+kafka-python==3.0.13
+pyarrow==21.0.0
+setuptools==69.5.1

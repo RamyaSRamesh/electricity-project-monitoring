@@ -1,0 +1,16 @@
+﻿.git/
+.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.ipynb
+data/
+certs/
+kafka-backup/
+kafka-container-backup.tar
+mlflow.db
+mlruns/
+models/location_normalized_gbt/
+.venv/
+venv/
+.env

@@ -1,0 +1,1 @@
+{"class":"pyspark.ml.pipeline.PipelineModel","timestamp":1798180934571,"sparkVersion":"4.2.0","uid":"PipelineModel_1f3cd218ec20","paramMap":{"stageUids":["StringIndexer_70a1289d6822","OneHotEncoder_1235d7334744"],"language":"Python"},"defaultParamMap":{}}

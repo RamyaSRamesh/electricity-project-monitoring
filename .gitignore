@@ -1,0 +1,43 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+certs/
+*.pem
+*.key
+*.crt
+
+# Large historical datasets
+data/*
+!data/README.md
+
+# Kafka local data and backups
+kafka-backup/
+kafka-container-backup.tar
+kafka/data/
+kafka/logs/
+
+# Local experiment tracking
+mlflow.db
+mlruns/
+
+# Original Databricks model (deployment uses compatible copy)
+models/location_normalized_gbt/
+
+# Temporary diagnostics and generated files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.vscode/
+.idea/
